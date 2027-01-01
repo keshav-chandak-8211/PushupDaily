@@ -18,7 +18,8 @@
 			projectRoot = "";
 			targets = (A10000000000000000000003,);
 		};
-		A10000000000000000000002 = { isa = PBXGroup; children = (A10000000000000000000005, A10000000000000000000006, A10000000000000000000004,); sourceTree = "<group>"; };
+		A10000000000000000000002 = { isa = PBXGroup; children = (A10000000000000000000019, A10000000000000000000004,); sourceTree = "<group>"; };
+		A10000000000000000000019 = { isa = PBXGroup; children = (A10000000000000000000005, A10000000000000000000006,); path = PushupDaily; sourceTree = "<group>"; };
 		A10000000000000000000004 = { isa = PBXGroup; children = (A10000000000000000000007,); name = Products; sourceTree = "<group>"; };
 		A10000000000000000000005 = { isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PushupDailyApp.swift; sourceTree = "<group>"; };
 		A10000000000000000000006 = { isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContentView.swift; sourceTree = "<group>"; };
